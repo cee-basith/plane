@@ -1,0 +1,9 @@
+# Latest migration of every Plane app. `python manage.py makemigrations` rewrites
+# this file; never edit it by hand.
+#
+# A merge conflict here means another PR added a migration to the same app first:
+# merge preview, delete your migration, and run makemigrations again.
+
+db: 0132_role_assignees_enabled
+
+license: 0007_platform_phase1

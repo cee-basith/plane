@@ -1,0 +1,657 @@
+{
+  "workspace_creation": {
+    "heading": "Maak je werkruimte aan",
+    "subheading": "Om Plane te gebruiken moet je een werkruimte aanmaken of aan een werkruimte deelnemen.",
+    "form": {
+      "name": {
+        "label": "Geef je werkruimte een naam",
+        "placeholder": "Iets vertrouwds en herkenbaars werkt altijd het beste."
+      },
+      "url": {
+        "label": "Stel de URL van je werkruimte in",
+        "placeholder": "Typ of plak een URL",
+        "edit_slug": "Je kunt alleen de slug van de URL bewerken"
+      },
+      "organization_size": {
+        "label": "Hoeveel mensen gaan deze werkruimte gebruiken?",
+        "placeholder": "Kies een bereik"
+      }
+    },
+    "errors": {
+      "creation_disabled": {
+        "title": "Alleen je instantiebeheerder kan werkruimtes aanmaken",
+        "description": "Als je het e-mailadres van je instantiebeheerder kent, klik dan op de knop hieronder om contact met hen op te nemen.",
+        "request_button": "Instantiebeheerder aanvragen"
+      },
+      "validation": {
+        "name_alphanumeric": "Namen van werkruimtes mogen alleen (' '), ('-'), ('_') en alfanumerieke tekens bevatten.",
+        "name_length": "Beperk je naam tot 80 tekens.",
+        "url_alphanumeric": "URL's mogen alleen ('-') en alfanumerieke tekens bevatten.",
+        "url_length": "Beperk je URL tot 48 tekens.",
+        "url_already_taken": "Deze werkruimte-URL is al in gebruik!"
+      }
+    },
+    "request_email": {
+      "subject": "Aanvraag voor een nieuwe werkruimte",
+      "body": "Hoi instantiebeheerder(s),\n\nMaak alsjeblieft een nieuwe werkruimte aan met de URL [/werkruimte-naam] voor [doel van de werkruimte].\n\nBedankt,\n{firstName} {lastName}\n{email}"
+    },
+    "button": {
+      "default": "Werkruimte aanmaken",
+      "loading": "Werkruimte aanmaken"
+    },
+    "toast": {
+      "success": {
+        "title": "Gelukt",
+        "message": "Werkruimte succesvol aangemaakt"
+      },
+      "error": {
+        "title": "Fout",
+        "message": "Werkruimte kon niet worden aangemaakt. Probeer het opnieuw."
+      }
+    }
+  },
+  "workspace_dashboard": {
+    "empty_state": {
+      "general": {
+        "title": "Overzicht van je projecten, activiteit en statistieken",
+        "description": "Welkom bij Plane, we zijn blij dat je er bent. Maak je eerste project aan en volg je werkitems, en deze pagina verandert in een plek die je helpt vooruit te komen. Beheerders zien ook items die hun team helpen vooruit te komen.",
+        "primary_button": {
+          "text": "Bouw je eerste project",
+          "comic": {
+            "title": "Alles begint met een project in Plane",
+            "description": "Een project kan een productroadmap zijn, een marketingcampagne of de lancering van een nieuwe auto."
+          }
+        }
+      }
+    }
+  },
+  "workspace_analytics": {
+    "label": "Analyses",
+    "page_label": "{workspace} - Analyses",
+    "open_tasks": "Totaal aantal openstaande taken",
+    "error": "Er ging iets mis bij het ophalen van de gegevens.",
+    "work_items_closed_in": "Werkitems gesloten in",
+    "selected_projects": "Geselecteerde projecten",
+    "total_members": "Totaal aantal leden",
+    "total_cycles": "Totaal aantal cycli",
+    "total_modules": "Totaal aantal modules",
+    "pending_work_items": {
+      "title": "Openstaande werkitems",
+      "empty_state": "Analyse van openstaande werkitems per collega verschijnt hier."
+    },
+    "work_items_closed_in_a_year": {
+      "title": "Werkitems gesloten in een jaar",
+      "empty_state": "Sluit werkitems om hiervan een analyse in de vorm van een grafiek te zien."
+    },
+    "most_work_items_created": {
+      "title": "Meeste werkitems aangemaakt",
+      "empty_state": "Collega's en het aantal werkitems dat zij hebben aangemaakt verschijnt hier."
+    },
+    "most_work_items_closed": {
+      "title": "Meeste werkitems gesloten",
+      "empty_state": "Collega's en het aantal werkitems dat zij hebben gesloten verschijnt hier."
+    },
+    "tabs": {
+      "scope_and_demand": "Omvang en vraag",
+      "custom": "Aangepaste analytics"
+    },
+    "total": "Totaal {entity}",
+    "started_work_items": "Gestart {entity}",
+    "backlog_work_items": "Backlog {entity}",
+    "un_started_work_items": "Niet-gestart {entity}",
+    "completed_work_items": "Voltooid {entity}",
+    "project_insights": "Projectinzichten",
+    "summary_of_projects": "Samenvatting van projecten",
+    "all_projects": "Alle projecten",
+    "trend_on_charts": "Trend in grafieken",
+    "active_projects": "Actieve projecten",
+    "customized_insights": "Aangepaste inzichten",
+    "created_vs_resolved": "Aangemaakt versus opgelost",
+    "empty_state": {
+      "project_insights": {
+        "title": "Nog geen gegevens",
+        "description": "Werkitems die aan jou zijn toegewezen, uitgesplitst per status, verschijnen hier."
+      },
+      "created_vs_resolved": {
+        "title": "Nog geen gegevens",
+        "description": "Werkitems die in de loop van de tijd zijn aangemaakt en opgelost verschijnen hier."
+      },
+      "customized_insights": {
+        "title": "Nog geen gegevens",
+        "description": "Werkitems die aan jou zijn toegewezen, uitgesplitst per status, verschijnen hier."
+      },
+      "general": {
+        "title": "Volg voortgang, werklast en toewijzingen. Spot trends, verwijder blokkades en laat werk sneller vorderen",
+        "description": "Bekijk omvang versus vraag, inschattingen en scope creep. Zie de prestaties per teamlid en team, en zorg ervoor dat je project op tijd loopt.",
+        "primary_button": {
+          "text": "Start je eerste project",
+          "comic": {
+            "title": "Analyses werken het beste met cycli en modules",
+            "description": "Plaats je werkitems eerst in cycli met een vaste tijdsduur en groepeer, als je kunt, werkitems die meer dan een cyclus beslaan in modules. Bekijk beide in de linkernavigatie."
+          }
+        }
+      },
+      "cycle_progress": {
+        "title": "Nog geen gegevens",
+        "description": "Analyses over cyclusvoortgang verschijnen hier. Voeg werkitems toe aan cycli om de voortgang te gaan volgen."
+      },
+      "module_progress": {
+        "title": "Nog geen gegevens",
+        "description": "Analyses over modulevoortgang verschijnen hier. Voeg werkitems toe aan modules om de voortgang te gaan volgen."
+      },
+      "intake_trends": {
+        "title": "Nog geen gegevens",
+        "description": "Analyses over intaketrends verschijnen hier. Voeg werkitems toe aan de intake om trends te gaan volgen."
+      }
+    },
+    "upgrade_to_plan": "Upgrade naar {plan} om {tab} te ontgrendelen",
+    "workitem_resolved_vs_pending": "Werkitems opgelost versus openstaand",
+    "projects_by_status": "Projecten op status",
+    "active_users": "Actieve gebruikers",
+    "intake_trends": "Intaketrends"
+  },
+  "workspace_projects": {
+    "label": "{count, plural, one {Project} other {Projecten}}",
+    "create": {
+      "label": "Project toevoegen"
+    },
+    "network": {
+      "label": "Netwerk",
+      "private": {
+        "title": "Privé",
+        "description": "Alleen toegankelijk op uitnodiging"
+      },
+      "public": {
+        "title": "Openbaar",
+        "description": "Iedereen in de werkruimte behalve gasten kan deelnemen"
+      }
+    },
+    "error": {
+      "permission": "Je hebt geen toestemming om deze actie uit te voeren.",
+      "cycle_delete": "Verwijderen van cyclus mislukt",
+      "module_delete": "Verwijderen van module mislukt",
+      "issue_delete": "Verwijderen van werkitem mislukt"
+    },
+    "state": {
+      "backlog": "Backlog",
+      "unstarted": "Niet gestart",
+      "started": "Gestart",
+      "completed": "Voltooid",
+      "cancelled": "Geannuleerd"
+    },
+    "sort": {
+      "manual": "Handmatig",
+      "name": "Naam",
+      "created_at": "Aanmaakdatum",
+      "members_length": "Aantal leden"
+    },
+    "scope": {
+      "my_projects": "Mijn projecten",
+      "archived_projects": "Gearchiveerd"
+    },
+    "common": {
+      "months_count": "{months, plural, one{# maand} other{# maanden}}",
+      "days_count": "{days, plural, one{# dag} other{# dagen}}"
+    },
+    "empty_state": {
+      "general": {
+        "title": "Geen actieve projecten",
+        "description": "Zie elk project als het bovenliggende geheel voor doelgericht werk. Projecten zijn de plek waar jobs, cycli en modules leven en helpen je, samen met je collega's, dat doel te bereiken. Maak een nieuw project aan of filter op gearchiveerde projecten.",
+        "primary_button": {
+          "text": "Start je eerste project",
+          "comic": {
+            "title": "Alles begint met een project in Plane",
+            "description": "Een project kan een productroadmap zijn, een marketingcampagne of de lancering van een nieuwe auto."
+          }
+        }
+      },
+      "no_projects": {
+        "title": "Geen project",
+        "description": "Om werkitems aan te maken of je werk te beheren moet je een project aanmaken of deel uitmaken van een project.",
+        "primary_button": {
+          "text": "Start je eerste project",
+          "comic": {
+            "title": "Alles begint met een project in Plane",
+            "description": "Een project kan een productroadmap zijn, een marketingcampagne of de lancering van een nieuwe auto."
+          }
+        }
+      },
+      "filter": {
+        "title": "Geen overeenkomende projecten",
+        "description": "Geen projecten gevonden die aan de criteria voldoen.\nMaak in plaats daarvan een nieuw project aan."
+      },
+      "search": {
+        "description": "Geen projecten gevonden die aan de criteria voldoen.\nMaak in plaats daarvan een nieuw project aan"
+      }
+    },
+    "card": {
+      "joined": "Lid",
+      "archived": "Gearchiveerd",
+      "no_lead": "Geen lead"
+    }
+  },
+  "workspace_views": {
+    "add_view": "Weergave toevoegen",
+    "empty_state": {
+      "all-issues": {
+        "title": "Geen werkitems in het project",
+        "description": "Eerste project klaar! Verdeel je werk nu in traceerbare stukken met werkitems. We gaan aan de slag!",
+        "primary_button": {
+          "text": "Nieuw werkitem aanmaken"
+        }
+      },
+      "assigned": {
+        "title": "Nog geen werkitems",
+        "description": "Werkitems die aan jou zijn toegewezen kun je hier volgen.",
+        "primary_button": {
+          "text": "Nieuw werkitem aanmaken"
+        }
+      },
+      "created": {
+        "title": "Nog geen werkitems",
+        "description": "Alle werkitems die je hebt aangemaakt komen hier, volg ze hier direct.",
+        "primary_button": {
+          "text": "Nieuw werkitem aanmaken"
+        }
+      },
+      "subscribed": {
+        "title": "Nog geen werkitems",
+        "description": "Abonneer je op werkitems waarin je geïnteresseerd bent en volg ze hier allemaal."
+      },
+      "custom-view": {
+        "title": "Nog geen werkitems",
+        "description": "Werkitems die aan de filters voldoen, volg ze hier allemaal."
+      }
+    },
+    "delete_view": {
+      "title": "Weet je zeker dat je deze weergave wilt verwijderen?",
+      "content": "Als je bevestigt, worden alle sorteer-, filter- en weergaveopties plus de gekozen lay-out voor deze weergave permanent verwijderd zonder dat ze kunnen worden hersteld."
+    }
+  },
+  "workspace_draft_issues": {
+    "draft_an_issue": "Werkitem als concept opstellen",
+    "empty_state": {
+      "title": "Half geschreven werkitems, en binnenkort reacties, verschijnen hier.",
+      "description": "Om dit uit te proberen, begin met het toevoegen van een werkitem en laat het halverwege staan of maak hieronder je eerste concept aan. 😉",
+      "primary_button": {
+        "text": "Maak je eerste concept aan"
+      }
+    },
+    "delete_modal": {
+      "title": "Concept verwijderen",
+      "description": "Weet je zeker dat je dit concept wilt verwijderen? Dit kan niet ongedaan worden gemaakt."
+    },
+    "toasts": {
+      "created": {
+        "success": "Concept aangemaakt",
+        "error": "Werkitem kon niet worden aangemaakt. Probeer het opnieuw."
+      },
+      "deleted": {
+        "success": "Concept verwijderd"
+      }
+    }
+  },
+  "workspace_pages": {
+    "empty_state": {
+      "general": {
+        "title": "Schrijf een notitie, een document of een volledige kennisbank. Laat Galileo, de AI-assistent van Plane, je op weg helpen",
+        "description": "Pagina's zijn de plek om je gedachten in Plane vast te leggen. Maak vergadernotities, geef ze eenvoudig opmaak, sluit werkitems in, deel ze in met een bibliotheek aan componenten en houd ze allemaal binnen de context van je project. Roep Galileo, de AI van Plane, aan met een sneltoets of een klik op de knop om elk document snel af te ronden.",
+        "primary_button": {
+          "text": "Maak je eerste pagina aan"
+        }
+      },
+      "private": {
+        "title": "Nog geen privépagina's",
+        "description": "Bewaar je privégedachten hier. Wanneer je klaar bent om te delen, is het team maar een klik verwijderd.",
+        "primary_button": {
+          "text": "Maak je eerste pagina aan"
+        }
+      },
+      "public": {
+        "title": "Nog geen werkruimtepagina's",
+        "description": "Bekijk hier pagina's die met iedereen in je werkruimte worden gedeeld.",
+        "primary_button": {
+          "text": "Maak je eerste pagina aan"
+        }
+      },
+      "archived": {
+        "title": "Nog geen gearchiveerde pagina's",
+        "description": "Archiveer pagina's die niet op je radar staan. Open ze hier wanneer nodig."
+      },
+      "shared": {
+        "title": "Nog geen gedeelde pagina's",
+        "description": "Pagina's die anderen met je hebben gedeeld verschijnen hier."
+      }
+    }
+  },
+  "workspace_cycles": {
+    "empty_state": {
+      "active": {
+        "title": "Geen actieve cycli",
+        "description": "Cycli van je projecten die een periode omvatten waarbinnen de datum van vandaag valt. Vind hier de voortgang en details van al je actieve cycli."
+      }
+    }
+  },
+  "workspace": {
+    "members_import": {
+      "title": "Leden importeren uit CSV",
+      "description": "Upload een CSV met de kolommen: Email, Display Name, First Name, Last Name, Role (5, 15 of 20)",
+      "dropzone": {
+        "active": "Sleep het CSV-bestand hierheen",
+        "inactive": "Sleep en zet neer of klik om te uploaden",
+        "file_type": "Alleen .csv-bestanden worden ondersteund"
+      },
+      "buttons": {
+        "cancel": "Annuleren",
+        "import": "Importeren",
+        "try_again": "Opnieuw proberen",
+        "close": "Sluiten",
+        "done": "Klaar"
+      },
+      "progress": {
+        "uploading": "Uploaden...",
+        "importing": "Importeren..."
+      },
+      "summary": {
+        "title": {
+          "failed": "Importeren mislukt",
+          "complete": "Importeren voltooid"
+        },
+        "message": {
+          "seat_limit": "Kan geen leden importeren vanwege beperkingen op het aantal plekken.",
+          "success": "{count} lid{plural} succesvol toegevoegd aan de werkruimte.",
+          "no_imports": "Er zijn geen leden geïmporteerd uit het CSV-bestand."
+        },
+        "stats": {
+          "successful": "Geslaagd",
+          "failed": "Mislukt"
+        },
+        "download_errors": "Fouten downloaden"
+      },
+      "toast": {
+        "invalid_file": {
+          "title": "Ongeldig bestand",
+          "message": "Alleen CSV-bestanden worden ondersteund."
+        },
+        "import_failed": {
+          "title": "Importeren mislukt",
+          "message": "Er ging iets mis."
+        }
+      }
+    }
+  },
+  "instance_workspaces": {
+    "empty_state": {
+      "title": "Nog geen werkruimtes",
+      "description": "Werkruimtes die op deze instantie zijn gemaakt, worden hier weergegeven."
+    }
+  },
+  "project_portfolio": {
+    "title": "Portfolio",
+    "search_placeholder": "Search projects",
+    "stats": {
+      "total": "Total",
+      "active": "Active",
+      "completed": "Completed",
+      "archived": "Archived",
+      "planning": "Planning",
+      "on_hold": "On hold",
+      "healthy": "Healthy",
+      "at_risk": "At risk",
+      "critical": "Critical",
+      "inactive": "Inactive"
+    },
+    "filters": {
+      "status": "Status",
+      "health": "Health",
+      "lead": "Lead",
+      "category": "Category",
+      "department": "Department",
+      "order_by": "Sort by",
+      "all": "All"
+    },
+    "status": {
+      "active": "Active",
+      "completed": "Completed",
+      "archived": "Archived",
+      "planning": "Planning",
+      "on_hold": "On hold"
+    },
+    "health": {
+      "healthy": "Healthy",
+      "at_risk": "At risk",
+      "critical": "Critical",
+      "inactive": "Inactive",
+      "archived": "Archived"
+    },
+    "sort": {
+      "updated_at": "Last updated",
+      "created_at": "Created",
+      "name": "Name",
+      "last_activity": "Last activity",
+      "portfolio_category": "Category"
+    },
+    "table": {
+      "select_all": "Select all",
+      "select_project": "Select {name}",
+      "project": "Project",
+      "lead": "Lead",
+      "status": "Status",
+      "health": "Health",
+      "category": "Category",
+      "department": "Department",
+      "created": "Created",
+      "last_activity": "Last activity",
+      "progress": "Progress",
+      "empty": "No projects match your filters."
+    },
+    "categories_heading": "By category",
+    "bulk": {
+      "actions": "Bulk actions",
+      "set_active": "Set active",
+      "set_planning": "Set planning",
+      "set_on_hold": "Set on hold",
+      "set_completed": "Set completed",
+      "archive": "Archive",
+      "assign_lead": "Assign lead",
+      "add_members": "Add members",
+      "remove_members": "Remove members",
+      "update_metadata": "Update fields",
+      "export": "Export CSV",
+      "confirm_archive_title": "Archive projects?",
+      "confirm_archive_content": "{count, plural, one {Archive # selected project? Members will lose access until it is restored.} other {Archive # selected projects? Members will lose access until they are restored.}}",
+      "confirm_remove_title": "Remove members?",
+      "confirm_remove_content": "Remove selected members from {count, plural, one {# project} other {# projects}}?",
+      "loading": "Applying changes",
+      "success": "Projects updated",
+      "error": "Bulk action failed",
+      "export_success": "Export started",
+      "select_members": "Select members",
+      "select_lead": "Project lead",
+      "category": "Category",
+      "department": "Department",
+      "client": "Client",
+      "priority": "Priority (1–5)"
+    },
+    "audit": {
+      "title": "Bulk change history",
+      "empty": "No bulk actions recorded yet."
+    },
+    "health_config": {
+      "title": "Health rules",
+      "description": "Configure when projects are marked at risk, critical, or inactive.",
+      "inactive_days": "Inactive after (days)",
+      "at_risk_days": "At risk after no activity (days)",
+      "critical_days": "Critical after no activity (days)",
+      "at_risk_overdue_pct": "At risk overdue work items (%)",
+      "critical_overdue_pct": "Critical overdue work items (%)",
+      "blocked_label": "Blocked label name",
+      "save": "Save rules",
+      "saved": "Health rules saved"
+    },
+    "settings": {
+      "title": "Portfolio organization",
+      "description": "Lifecycle, category, and ownership metadata for this project.",
+      "lifecycle": "Lifecycle status",
+      "category": "Category",
+      "department": "Department",
+      "team": "Department / team",
+      "client": "Client or business unit",
+      "priority": "Priority",
+      "metadata_note": "Use custom metadata for integrations; stored as JSON on the project."
+    },
+    "load_more": "Load more"
+  },
+  "workspace_tasks": {
+    "title": "Workspace tasks",
+    "search_placeholder": "Search work items",
+    "overdue": "Overdue",
+    "tabs": {
+      "tasks": "Tasks",
+      "automation": "Automation",
+      "dependencies": "Dependencies",
+      "milestones": "Milestones",
+      "reports": "Reports"
+    },
+    "filters": {
+      "search": "Search",
+      "project": "Project",
+      "priority": "Priority",
+      "assignee": "Assignee",
+      "order_by": "Sort by",
+      "all": "All"
+    },
+    "sort": {
+      "updated_at": "Last updated",
+      "created_at": "Created",
+      "priority": "Priority",
+      "target_date": "Due date"
+    },
+    "table": {
+      "select_all": "Select all",
+      "work_item": "Work item",
+      "project": "Project",
+      "priority": "Priority",
+      "state": "State",
+      "due": "Due",
+      "blocked": "Blocked by",
+      "empty": "No work items match your filters."
+    },
+    "bulk": {
+      "loading": "Updating work items…",
+      "success": "Work items updated.",
+      "error": "Update failed.",
+      "export_success": "Export started.",
+      "set_priority": "Priority",
+      "apply_priority": "Apply priority",
+      "assign": "Assignee",
+      "apply_assign": "Assign",
+      "export": "Export CSV",
+      "archive": "Archive",
+      "confirm_archive_title": "Archive work items?",
+      "confirm_archive_content": "{count, plural, one {Archive # selected work item?} other {Archive # selected work items?}}"
+    },
+    "audit": {
+      "title": "Bulk change history",
+      "empty": "No bulk actions recorded yet."
+    },
+    "dependencies": {
+      "blocked_count": "{count} blocked-by relations in view"
+    },
+    "milestones": {
+      "completion": "{pct}% complete",
+      "empty": "No milestones yet."
+    },
+    "automation": {
+      "rule_name": "Rule name",
+      "add_rule": "Add rule",
+      "created": "Rule created.",
+      "disabled": "disabled",
+      "enable": "Enable",
+      "disable": "Disable",
+      "runs_title": "Recent runs",
+      "trigger": {
+        "overdue": "Overdue",
+        "state_change": "State",
+        "priority_change": "Priority"
+      }
+    },
+    "reports": {
+      "summary": "Summary",
+      "total": "Open work items",
+      "completed": "Completed (in list)",
+      "overdue": "Overdue",
+      "by_project": "By project",
+      "by_assignee": "By assignee"
+    },
+    "escalation": {
+      "title": "Escalation rules",
+      "lead_days": "Notify lead after (days)",
+      "admin_days": "Escalate to admin after (days)"
+    }
+  },
+  "workspace_insights": {
+    "title": "Insights hub",
+    "tabs": {
+      "dashboard": "Dashboard",
+      "projects": "Project analytics",
+      "teams": "Team analytics",
+      "cross_project": "Cross-project",
+      "reports": "Reports"
+    },
+    "filters": {
+      "start": "Start date",
+      "end": "End date"
+    },
+    "dashboard": {
+      "completed": "Completed",
+      "pending": "Pending",
+      "overdue": "Overdue",
+      "delivery_trend": "Delivery trend",
+      "health": "Project health",
+      "activity": "Recent activity"
+    },
+    "projects": {
+      "select": "Select project",
+      "completion": "Completion",
+      "open": "Open",
+      "overdue": "Overdue",
+      "blocked": "Blocked relations",
+      "milestones": "Milestones"
+    },
+    "teams": {
+      "user": "User",
+      "assigned": "Assigned",
+      "completed": "Completed",
+      "pending": "Pending",
+      "overdue": "Overdue"
+    },
+    "cross": {
+      "category_filter": "Filter by category",
+      "project": "Project",
+      "health": "Health",
+      "overdue": "Overdue",
+      "blocked": "Blocked",
+      "completion": "Completion %"
+    },
+    "reports": {
+      "builder": "Report builder",
+      "name": "Report name",
+      "entity_issues": "Work items",
+      "entity_projects": "Projects",
+      "group_by": "Group by field",
+      "save": "Save report",
+      "saved": "Report saved",
+      "exporting": "Exporting…",
+      "export_done": "Export ready",
+      "export_error": "Export failed"
+    },
+    "scheduled": {
+      "title": "Scheduled reports",
+      "name": "Schedule name",
+      "add_weekly": "Add weekly schedule",
+      "disabled": "disabled",
+      "history": "Delivery history"
+    }
+  }
+}

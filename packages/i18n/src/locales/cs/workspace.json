@@ -1,0 +1,657 @@
+{
+  "workspace_creation": {
+    "heading": "Vytvořte si pracovní prostor",
+    "subheading": "Pro používání Plane musíte vytvořit nebo se připojit k pracovnímu prostoru.",
+    "form": {
+      "name": {
+        "label": "Pojmenujte svůj pracovní prostor",
+        "placeholder": "Vhodné je použít něco známého a rozpoznatelného."
+      },
+      "url": {
+        "label": "Nastavte URL vašeho prostoru",
+        "placeholder": "Zadejte nebo vložte URL",
+        "edit_slug": "Můžete upravit pouze část URL (slug)"
+      },
+      "organization_size": {
+        "label": "Kolik lidí bude tento prostor používat?",
+        "placeholder": "Vyberte rozsah"
+      }
+    },
+    "errors": {
+      "creation_disabled": {
+        "title": "Pouze správce instance může vytvářet pracovní prostory",
+        "description": "Pokud znáte e-mail správce instance, klikněte na tlačítko níže pro kontakt.",
+        "request_button": "Požádat správce instance"
+      },
+      "validation": {
+        "name_alphanumeric": "Názvy pracovních prostorů mohou obsahovat pouze (' '), ('-'), ('_') a alfanumerické znaky.",
+        "name_length": "Název omezen na 80 znaků.",
+        "url_alphanumeric": "URL mohou obsahovat pouze ('-') a alfanumerické znaky.",
+        "url_length": "URL omezena na 48 znaků.",
+        "url_already_taken": "URL pracovního prostoru je již obsazena!"
+      }
+    },
+    "request_email": {
+      "subject": "Žádost o nový pracovní prostor",
+      "body": "Ahoj správci,\n\nProsím vytvořte nový pracovní prostor s URL [/workspace-name] pro [účel vytvoření].\n\nDíky,\n{firstName} {lastName}\n{email}"
+    },
+    "button": {
+      "default": "Vytvořit pracovní prostor",
+      "loading": "Vytváření pracovního prostoru"
+    },
+    "toast": {
+      "success": {
+        "title": "Úspěch",
+        "message": "Pracovní prostor úspěšně vytvořen"
+      },
+      "error": {
+        "title": "Chyba",
+        "message": "Vytvoření pracovního prostoru se nezdařilo. Zkuste to prosím znovu."
+      }
+    }
+  },
+  "workspace_dashboard": {
+    "empty_state": {
+      "general": {
+        "title": "Přehled projektů, aktivit a metrik",
+        "description": "Vítejte v Plane, jsme rádi, že jste zde. Vytvořte první projekt, sledujte pracovní položky a tato stránka se promění v prostor pro váš pokrok. Správci zde uvidí i položky pomáhající týmu.",
+        "primary_button": {
+          "text": "Vytvořte první projekt",
+          "comic": {
+            "title": "Vše začíná projektem v Plane",
+            "description": "Projektem může být roadmapa produktu, marketingová kampaň nebo uvedení nového auta."
+          }
+        }
+      }
+    }
+  },
+  "workspace_analytics": {
+    "label": "Analytika",
+    "page_label": "{workspace} - Analytika",
+    "open_tasks": "Celkem otevřených úkolů",
+    "error": "Při načítání dat došlo k chybě.",
+    "work_items_closed_in": "Pracovní položky uzavřené v",
+    "selected_projects": "Vybrané projekty",
+    "total_members": "Celkem členů",
+    "total_cycles": "Celkem cyklů",
+    "total_modules": "Celkem modulů",
+    "pending_work_items": {
+      "title": "Čekající pracovní položky",
+      "empty_state": "Zde se zobrazí analýza čekajících položek podle spolupracovníků."
+    },
+    "work_items_closed_in_a_year": {
+      "title": "Pracovní položky uzavřené v roce",
+      "empty_state": "Uzavírejte položky pro zobrazení analýzy v grafu."
+    },
+    "most_work_items_created": {
+      "title": "Nejvíce vytvořených položek",
+      "empty_state": "Zobrazí se spolupracovníci a počet jimi vytvořených položek."
+    },
+    "most_work_items_closed": {
+      "title": "Nejvíce uzavřených položek",
+      "empty_state": "Zobrazí se spolupracovníci a počet jimi uzavřených položek."
+    },
+    "tabs": {
+      "scope_and_demand": "Rozsah a poptávka",
+      "custom": "Vlastní analytika"
+    },
+    "total": "Celkový počet {entity}",
+    "started_work_items": "Zahájené {entity}",
+    "backlog_work_items": "Backlog {entity}",
+    "un_started_work_items": "Nezahájené {entity}",
+    "completed_work_items": "Dokončené {entity}",
+    "project_insights": "Přehled projektu",
+    "summary_of_projects": "Souhrn projektů",
+    "all_projects": "Všechny projekty",
+    "trend_on_charts": "Trend na grafech",
+    "active_projects": "Aktivní projekty",
+    "customized_insights": "Přizpůsobené přehledy",
+    "created_vs_resolved": "Vytvořeno vs Vyřešeno",
+    "empty_state": {
+      "project_insights": {
+        "title": "Zatím žádná data",
+        "description": "Pracovní položky přiřazené vám, rozdělené podle stavu, se zde zobrazí."
+      },
+      "created_vs_resolved": {
+        "title": "Zatím žádná data",
+        "description": "Pracovní položky vytvořené a vyřešené v průběhu času se zde zobrazí."
+      },
+      "customized_insights": {
+        "title": "Zatím žádná data",
+        "description": "Pracovní položky přiřazené vám, rozdělené podle stavu, se zde zobrazí."
+      },
+      "general": {
+        "title": "Sledujte pokrok, pracovní zátěž a alokace. Odhalte trendy, odstraňte překážky a zrychlete práci",
+        "description": "Porovnávejte rozsah s poptávkou, odhady a rozšiřování rozsahu. Získejte výkonnost podle členů týmu a týmů a zajistěte, aby váš projekt běžel včas.",
+        "primary_button": {
+          "text": "Začněte svůj první projekt",
+          "comic": {
+            "title": "Analytika funguje nejlépe s Cykly + Moduly",
+            "description": "Nejprve časově ohraničte své problémy do Cyklů a pokud můžete, seskupte problémy, které trvají déle než jeden cyklus, do Modulů. Podívejte se na obojí v levé navigaci."
+          }
+        }
+      },
+      "cycle_progress": {
+        "title": "Zatím žádná data",
+        "description": "Analýza postupu cyklu se zobrazí zde. Přidejte pracovní položky do cyklů, abyste mohli sledovat postup."
+      },
+      "module_progress": {
+        "title": "Zatím žádná data",
+        "description": "Analýza postupu modulu se zobrazí zde. Přidejte pracovní položky do modulů, abyste mohli sledovat postup."
+      },
+      "intake_trends": {
+        "title": "Zatím žádná data",
+        "description": "Analýza trendů příjmu se zobrazí zde. Přidejte pracovní položky do příjmu, abyste mohli sledovat trendy."
+      }
+    },
+    "upgrade_to_plan": "Přejděte na plán {plan}, abyste odemkli kartu {tab}",
+    "workitem_resolved_vs_pending": "Vyřešené vs. čekající pracovní položky",
+    "projects_by_status": "Projekty podle stavu",
+    "active_users": "Aktivní uživatelé",
+    "intake_trends": "Trendy příjmů"
+  },
+  "workspace_projects": {
+    "label": "{count, plural, one {Projekt} few {Projekty} other {Projektů}}",
+    "create": {
+      "label": "Přidat projekt"
+    },
+    "network": {
+      "label": "Síť",
+      "private": {
+        "title": "Soukromý",
+        "description": "Přístupné pouze na pozvání"
+      },
+      "public": {
+        "title": "Veřejný",
+        "description": "Kdokoli v prostoru kromě hostů se může připojit"
+      }
+    },
+    "error": {
+      "permission": "Nemáte oprávnění k této akci.",
+      "cycle_delete": "Odstranění cyklu se nezdařilo",
+      "module_delete": "Odstranění modulu se nezdařilo",
+      "issue_delete": "Odstranění pracovní položky se nezdařilo"
+    },
+    "state": {
+      "backlog": "Backlog",
+      "unstarted": "Nezačato",
+      "started": "Zahájeno",
+      "completed": "Dokončeno",
+      "cancelled": "Zrušeno"
+    },
+    "sort": {
+      "manual": "Ručně",
+      "name": "Název",
+      "created_at": "Datum vytvoření",
+      "members_length": "Počet členů"
+    },
+    "scope": {
+      "my_projects": "Moje projekty",
+      "archived_projects": "Archivované"
+    },
+    "common": {
+      "months_count": "{months, plural, one{# měsíc} few{# měsíce} other{# měsíců}}",
+      "days_count": "{days, plural, one{# den} few{# dny} other{# dní}}"
+    },
+    "empty_state": {
+      "general": {
+        "title": "Žádné aktivní projekty",
+        "description": "Projekt je nadřazený cílům. Projekty obsahují Úkoly, Cykly a Moduly. Vytvořte nový nebo filtrujte archivované.",
+        "primary_button": {
+          "text": "Začněte první projekt",
+          "comic": {
+            "title": "Vše začíná projektem v Plane",
+            "description": "Projektem může být roadmapa produktu, marketingová kampaň nebo uvedení nového auta."
+          }
+        }
+      },
+      "no_projects": {
+        "title": "Žádné projekty",
+        "description": "Pro vytváření pracovních položek potřebujete vytvořit nebo být součástí projektu.",
+        "primary_button": {
+          "text": "Začněte první projekt",
+          "comic": {
+            "title": "Vše začíná projektem v Plane",
+            "description": "Projektem může být roadmapa produktu, marketingová kampaň nebo uvedení nového auta."
+          }
+        }
+      },
+      "filter": {
+        "title": "Žádné odpovídající projekty",
+        "description": "Nenalezeny projekty odpovídající kritériím.\n Vytvořte nový."
+      },
+      "search": {
+        "description": "Nenalezeny projekty odpovídající kritériím.\nVytvořte nový."
+      }
+    },
+    "card": {
+      "joined": "Připojeno",
+      "archived": "Archivováno",
+      "no_lead": "Bez vedoucího"
+    }
+  },
+  "workspace_views": {
+    "add_view": "Přidat pohled",
+    "empty_state": {
+      "all-issues": {
+        "title": "Žádné pracovní položky v projektu",
+        "description": "Vytvořte první položku a sledujte svůj pokrok!",
+        "primary_button": {
+          "text": "Vytvořit pracovní položku"
+        }
+      },
+      "assigned": {
+        "title": "Žádné přiřazené položky",
+        "description": "Zde uvidíte položky přiřazené vám.",
+        "primary_button": {
+          "text": "Vytvořit pracovní položku"
+        }
+      },
+      "created": {
+        "title": "Žádné vytvořené položky",
+        "description": "Zde jsou položky, které jste vytvořili.",
+        "primary_button": {
+          "text": "Vytvořit pracovní položku"
+        }
+      },
+      "subscribed": {
+        "title": "Žádné odebírané položky",
+        "description": "Přihlaste se k odběru položek, které vás zajímají."
+      },
+      "custom-view": {
+        "title": "Žádné odpovídající položky",
+        "description": "Zobrazí se položky odpovídající filtru."
+      }
+    },
+    "delete_view": {
+      "title": "Opravdu chcete smazat tento pohled?",
+      "content": "Pokud potvrdíte, všechny možnosti řazení, filtrování a zobrazení + rozvržení, které jste vybrali pro tento pohled, budou trvale odstraněny a nelze je obnovit."
+    }
+  },
+  "workspace_draft_issues": {
+    "draft_an_issue": "Vytvořit koncept položky",
+    "empty_state": {
+      "title": "Rozpracované položky a komentáře se zde zobrazí.",
+      "description": "Začněte vytvářet položku a nechte ji rozpracovanou.",
+      "primary_button": {
+        "text": "Vytvořit první koncept"
+      }
+    },
+    "delete_modal": {
+      "title": "Smazat koncept",
+      "description": "Opravdu chcete smazat tento koncept? Akce je nevratná."
+    },
+    "toasts": {
+      "created": {
+        "success": "Koncept vytvořen",
+        "error": "Vytvoření se nezdařilo"
+      },
+      "deleted": {
+        "success": "Koncept smazán"
+      }
+    }
+  },
+  "workspace_pages": {
+    "empty_state": {
+      "general": {
+        "title": "Napište poznámku, dokument nebo celou znalostní bázi. Získejte pomoc od Galilea, AI asistenta Plane, abyste začali",
+        "description": "Stránky jsou prostor pro myšlenky v Plane. Zaznamenejte si poznámky z jednání, snadno je naformátujte, vložte pracovní položky, uspořádejte je pomocí knihovny komponent a udržujte je všechny v kontextu vašeho projektu. Abychom usnadnili práci s jakýmkoli dokumentem, vyvolejte Galilea, AI Plane, pomocí zkratky nebo kliknutím na tlačítko.",
+        "primary_button": {
+          "text": "Vytvořit svou první stránku"
+        }
+      },
+      "private": {
+        "title": "Zatím žádné soukromé stránky",
+        "description": "Udržujte své soukromé myšlenky zde. Až budete připraveni sdílet, tým je jen na kliknutí daleko.",
+        "primary_button": {
+          "text": "Vytvořit svou první stránku"
+        }
+      },
+      "public": {
+        "title": "Zatím žádné stránky pracovního prostoru",
+        "description": "Zde uvidíte stránky sdílené se všemi ve vašem pracovním prostoru.",
+        "primary_button": {
+          "text": "Vytvořit svou první stránku"
+        }
+      },
+      "archived": {
+        "title": "Zatím žádné archivované stránky",
+        "description": "Archivujte stránky, které nejsou na vašem radaru. Zde k nim získáte přístup, když je potřebujete."
+      },
+      "shared": {
+        "title": "Zatím žádné sdílené stránky",
+        "description": "Stránky, které s vámi ostatní sdíleli, se objeví zde."
+      }
+    }
+  },
+  "workspace_cycles": {
+    "empty_state": {
+      "active": {
+        "title": "Žádné aktivní cykly",
+        "description": "Cyklus vašich projektů, který zahrnuje jakékoli období, které zahrnuje dnešní datum ve svém rozsahu. Najděte pokrok a detaily všech vašich aktivních cyklů zde."
+      }
+    }
+  },
+  "workspace": {
+    "members_import": {
+      "title": "Importovat členy z CSV",
+      "description": "Nahrajte CSV se sloupci: Email, Display Name, First Name, Last Name, Role (5, 15 nebo 20)",
+      "dropzone": {
+        "active": "Přetáhněte CSV soubor sem",
+        "inactive": "Přetáhněte nebo klikněte pro nahrání",
+        "file_type": "Podporovány jsou pouze soubory .csv"
+      },
+      "buttons": {
+        "cancel": "Zrušit",
+        "import": "Importovat",
+        "try_again": "Zkusit znovu",
+        "close": "Zavřít",
+        "done": "Hotovo"
+      },
+      "progress": {
+        "uploading": "Nahrávání...",
+        "importing": "Importování..."
+      },
+      "summary": {
+        "title": {
+          "failed": "Import selhal",
+          "complete": "Import dokončen"
+        },
+        "message": {
+          "seat_limit": "Nelze importovat členy kvůli omezení počtu míst.",
+          "success": "Úspěšně přidáno {count} člen{plural} do pracovního prostoru.",
+          "no_imports": "Ze souboru CSV nebyli importováni žádní členové."
+        },
+        "stats": {
+          "successful": "Úspěšné",
+          "failed": "Neúspěšné"
+        },
+        "download_errors": "Stáhnout chyby"
+      },
+      "toast": {
+        "invalid_file": {
+          "title": "Neplatný soubor",
+          "message": "Podporovány jsou pouze CSV soubory."
+        },
+        "import_failed": {
+          "title": "Import selhal",
+          "message": "Něco se pokazilo."
+        }
+      }
+    }
+  },
+  "instance_workspaces": {
+    "empty_state": {
+      "title": "Zatím žádné pracovní prostory",
+      "description": "Zde se zobrazí pracovní prostory vytvořené v této instanci."
+    }
+  },
+  "project_portfolio": {
+    "title": "Portfolio",
+    "search_placeholder": "Search projects",
+    "stats": {
+      "total": "Total",
+      "active": "Active",
+      "completed": "Completed",
+      "archived": "Archived",
+      "planning": "Planning",
+      "on_hold": "On hold",
+      "healthy": "Healthy",
+      "at_risk": "At risk",
+      "critical": "Critical",
+      "inactive": "Inactive"
+    },
+    "filters": {
+      "status": "Status",
+      "health": "Health",
+      "lead": "Lead",
+      "category": "Category",
+      "department": "Department",
+      "order_by": "Sort by",
+      "all": "All"
+    },
+    "status": {
+      "active": "Active",
+      "completed": "Completed",
+      "archived": "Archived",
+      "planning": "Planning",
+      "on_hold": "On hold"
+    },
+    "health": {
+      "healthy": "Healthy",
+      "at_risk": "At risk",
+      "critical": "Critical",
+      "inactive": "Inactive",
+      "archived": "Archived"
+    },
+    "sort": {
+      "updated_at": "Last updated",
+      "created_at": "Created",
+      "name": "Name",
+      "last_activity": "Last activity",
+      "portfolio_category": "Category"
+    },
+    "table": {
+      "select_all": "Select all",
+      "select_project": "Select {name}",
+      "project": "Project",
+      "lead": "Lead",
+      "status": "Status",
+      "health": "Health",
+      "category": "Category",
+      "department": "Department",
+      "created": "Created",
+      "last_activity": "Last activity",
+      "progress": "Progress",
+      "empty": "No projects match your filters."
+    },
+    "categories_heading": "By category",
+    "bulk": {
+      "actions": "Bulk actions",
+      "set_active": "Set active",
+      "set_planning": "Set planning",
+      "set_on_hold": "Set on hold",
+      "set_completed": "Set completed",
+      "archive": "Archive",
+      "assign_lead": "Assign lead",
+      "add_members": "Add members",
+      "remove_members": "Remove members",
+      "update_metadata": "Update fields",
+      "export": "Export CSV",
+      "confirm_archive_title": "Archive projects?",
+      "confirm_archive_content": "{count, plural, one {Archive # selected project? Members will lose access until it is restored.} other {Archive # selected projects? Members will lose access until they are restored.}}",
+      "confirm_remove_title": "Remove members?",
+      "confirm_remove_content": "Remove selected members from {count, plural, one {# project} other {# projects}}?",
+      "loading": "Applying changes",
+      "success": "Projects updated",
+      "error": "Bulk action failed",
+      "export_success": "Export started",
+      "select_members": "Select members",
+      "select_lead": "Project lead",
+      "category": "Category",
+      "department": "Department",
+      "client": "Client",
+      "priority": "Priority (1–5)"
+    },
+    "audit": {
+      "title": "Bulk change history",
+      "empty": "No bulk actions recorded yet."
+    },
+    "health_config": {
+      "title": "Health rules",
+      "description": "Configure when projects are marked at risk, critical, or inactive.",
+      "inactive_days": "Inactive after (days)",
+      "at_risk_days": "At risk after no activity (days)",
+      "critical_days": "Critical after no activity (days)",
+      "at_risk_overdue_pct": "At risk overdue work items (%)",
+      "critical_overdue_pct": "Critical overdue work items (%)",
+      "blocked_label": "Blocked label name",
+      "save": "Save rules",
+      "saved": "Health rules saved"
+    },
+    "settings": {
+      "title": "Portfolio organization",
+      "description": "Lifecycle, category, and ownership metadata for this project.",
+      "lifecycle": "Lifecycle status",
+      "category": "Category",
+      "department": "Department",
+      "team": "Department / team",
+      "client": "Client or business unit",
+      "priority": "Priority",
+      "metadata_note": "Use custom metadata for integrations; stored as JSON on the project."
+    },
+    "load_more": "Load more"
+  },
+  "workspace_tasks": {
+    "title": "Workspace tasks",
+    "search_placeholder": "Search work items",
+    "overdue": "Overdue",
+    "tabs": {
+      "tasks": "Tasks",
+      "automation": "Automation",
+      "dependencies": "Dependencies",
+      "milestones": "Milestones",
+      "reports": "Reports"
+    },
+    "filters": {
+      "search": "Search",
+      "project": "Project",
+      "priority": "Priority",
+      "assignee": "Assignee",
+      "order_by": "Sort by",
+      "all": "All"
+    },
+    "sort": {
+      "updated_at": "Last updated",
+      "created_at": "Created",
+      "priority": "Priority",
+      "target_date": "Due date"
+    },
+    "table": {
+      "select_all": "Select all",
+      "work_item": "Work item",
+      "project": "Project",
+      "priority": "Priority",
+      "state": "State",
+      "due": "Due",
+      "blocked": "Blocked by",
+      "empty": "No work items match your filters."
+    },
+    "bulk": {
+      "loading": "Updating work items…",
+      "success": "Work items updated.",
+      "error": "Update failed.",
+      "export_success": "Export started.",
+      "set_priority": "Priority",
+      "apply_priority": "Apply priority",
+      "assign": "Assignee",
+      "apply_assign": "Assign",
+      "export": "Export CSV",
+      "archive": "Archive",
+      "confirm_archive_title": "Archive work items?",
+      "confirm_archive_content": "{count, plural, one {Archive # selected work item?} other {Archive # selected work items?}}"
+    },
+    "audit": {
+      "title": "Bulk change history",
+      "empty": "No bulk actions recorded yet."
+    },
+    "dependencies": {
+      "blocked_count": "{count} blocked-by relations in view"
+    },
+    "milestones": {
+      "completion": "{pct}% complete",
+      "empty": "No milestones yet."
+    },
+    "automation": {
+      "rule_name": "Rule name",
+      "add_rule": "Add rule",
+      "created": "Rule created.",
+      "disabled": "disabled",
+      "enable": "Enable",
+      "disable": "Disable",
+      "runs_title": "Recent runs",
+      "trigger": {
+        "overdue": "Overdue",
+        "state_change": "State",
+        "priority_change": "Priority"
+      }
+    },
+    "reports": {
+      "summary": "Summary",
+      "total": "Open work items",
+      "completed": "Completed (in list)",
+      "overdue": "Overdue",
+      "by_project": "By project",
+      "by_assignee": "By assignee"
+    },
+    "escalation": {
+      "title": "Escalation rules",
+      "lead_days": "Notify lead after (days)",
+      "admin_days": "Escalate to admin after (days)"
+    }
+  },
+  "workspace_insights": {
+    "title": "Insights hub",
+    "tabs": {
+      "dashboard": "Dashboard",
+      "projects": "Project analytics",
+      "teams": "Team analytics",
+      "cross_project": "Cross-project",
+      "reports": "Reports"
+    },
+    "filters": {
+      "start": "Start date",
+      "end": "End date"
+    },
+    "dashboard": {
+      "completed": "Completed",
+      "pending": "Pending",
+      "overdue": "Overdue",
+      "delivery_trend": "Delivery trend",
+      "health": "Project health",
+      "activity": "Recent activity"
+    },
+    "projects": {
+      "select": "Select project",
+      "completion": "Completion",
+      "open": "Open",
+      "overdue": "Overdue",
+      "blocked": "Blocked relations",
+      "milestones": "Milestones"
+    },
+    "teams": {
+      "user": "User",
+      "assigned": "Assigned",
+      "completed": "Completed",
+      "pending": "Pending",
+      "overdue": "Overdue"
+    },
+    "cross": {
+      "category_filter": "Filter by category",
+      "project": "Project",
+      "health": "Health",
+      "overdue": "Overdue",
+      "blocked": "Blocked",
+      "completion": "Completion %"
+    },
+    "reports": {
+      "builder": "Report builder",
+      "name": "Report name",
+      "entity_issues": "Work items",
+      "entity_projects": "Projects",
+      "group_by": "Group by field",
+      "save": "Save report",
+      "saved": "Report saved",
+      "exporting": "Exporting…",
+      "export_done": "Export ready",
+      "export_error": "Export failed"
+    },
+    "scheduled": {
+      "title": "Scheduled reports",
+      "name": "Schedule name",
+      "add_weekly": "Add weekly schedule",
+      "disabled": "disabled",
+      "history": "Delivery history"
+    }
+  }
+}
